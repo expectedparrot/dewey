@@ -6,6 +6,8 @@ Dewey is an agent-facing CLI for building auditable literature reviews. It keeps
 
 Human documentation: [tutorial](https://expectedparrot.github.io/dewey/) · [source](docs/index.html)
 
+Run `dewey guide` for the workflow and `dewey next` in the project directory for the next step.
+
 ## Copy and paste into Codex or Claude Code
 
 ```text
